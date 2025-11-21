@@ -1,0 +1,38 @@
+[
+{
+"timestamp": "2025-03-10T10:00:05Z",
+"userId": "user-101",
+"resourceType": "vm",
+"unitsUsed": 45
+},
+{
+"timestamp": "2025-03-10T10:02:11Z",
+"userId": "user-102",
+"resourceType": "volume",
+"unitsUsed": 120
+},
+{
+"timestamp": "2025-03-10T10:10:19Z",
+"userId": "user-101",
+"resourceType": "network",
+"unitsUsed": 900
+},
+{
+"timestamp": "2025-03-10T10:21:00Z",
+"userId": "user-103",
+"resourceType": "vm",
+"unitsUsed": 30
+},
+{
+"timestamp": "2025-03-10T10:39:55Z",
+"userId": "user-102",
+"resourceType": "vm",
+"unitsUsed": 60
+},
+{
+"timestamp": "2025-03-10T10:59:22Z",
+"userId": "user-103",
+"resourceType": "network",
+"unitsUsed": 450
+}
+]
