@@ -11,6 +11,11 @@ export class WalletsService {
     ) { }
 
     async create(userId: string): Promise<UserWallet> {
+        const existing = await this.walletsRepository.findOne({ where: { userId } });
+        if (existing) {
+            return existing;
+        }
+
         const wallet = this.walletsRepository.create({ userId });
         return this.walletsRepository.save(wallet);
     }
